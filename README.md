@@ -18,18 +18,18 @@
 ```yaml
 name       : Faris Khaleel
 title      : Senior Integration & QA Automation Engineer
-location   : Abu Dhabi, UAE 🇦🇪
-company    : Shory Insurance Brokers (First.tech Group)
+location   : Dubai, UAE 🇦🇪
+company    : Shory Insurance Brokers (First.tech Group) · Founder @ Fashion Frame AI
 experience : 4+ Years
 
 focus:
-  - API Integration & Validation (REST, SOAP, Gov APIs)
-  - QA Automation at Scale
-  - Performance & Load Testing
-  - AI-Powered Automation (OCR + LLM pipelines)
+  - API Integration & Validation (REST, SOAP, OpenAPI, Gov APIs)
+  - QA Automation at Scale (Playwright, pytest, Postman/Newman, Gatling)
+  - Full-Stack & Applied AI (FastAPI, Next.js, SwiftUI/Kotlin, Local LLMs, MCP)
+  - Founder of Fashion Frame AI (fashionframe.ai — Top 10 at Pitch Night Dubai)
 
 education  : BSc Computer Science — University of Jordan
-currently  : Open to Senior Integration, QA & API Engineering roles
+currently  : Open to Senior Integration, QA Automation & API Engineering roles
 ```
 
 ---
@@ -46,8 +46,11 @@ currently  : Open to Senior Integration, QA & API Engineering roles
   <a href="https://github.com/faris-khaleel" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" height=28 />
   </a>
-  <a href="https://faris-khaleel.github.io/faris-khaleel-portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" height=28 />
+  <a href="https://fariskhaleel.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" height=28 />
+  </a>
+  <a href="https://fashionframe.ai/" target="_blank">
+    <img src="https://img.shields.io/badge/Fashion%20Frame%20AI-1E293B?style=for-the-badge&logo=sparkles&logoColor=white" height=28 />
   </a>
 </p>
 
@@ -119,12 +122,12 @@ currently  : Open to Senior Integration, QA & API Engineering roles
 ### 📊 Impact by Numbers
 
 <p align="center">
-  <img src="https://img.shields.io/badge/160%2B-APIs%20Integrated%20%26%20Validated-61dafb?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/17-Insurance%20Partners%20Onboarded-48bb78?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/190%2B-APIs%20Integrated%20%26%20Validated-61dafb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/23-Insurance%20Partners%20Onboarded-48bb78?style=for-the-badge" />
   <img src="https://img.shields.io/badge/500%2B-Endpoints%20Automated-ff9800?style=for-the-badge" />
   <img src="https://img.shields.io/badge/3%2C000%2B-Concurrent%20VUsers%20Simulated-9f7aea?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/7-Government%20Entities%20Integrated-fc8181?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/4%2B-Years%20of%20Experience-ed64a6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/8-Government%20Entities%20Integrated-fc8181?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Top%2010-Pitch%20Night%20Dubai%20(Fashion%20Frame)-ed64a6?style=for-the-badge" />
 </p>
 
 ---
@@ -154,11 +157,10 @@ currently  : Open to Senior Integration, QA & API Engineering roles
 
 | Role | Company | Period | Location |
 |------|---------|--------|----------|
-| 🔵 **Integration Engineer** | Shory Insurance Brokers (First.tech) | Nov 2024 – Present | Abu Dhabi, UAE |
+| ✨ **Founder & Software Engineer** | [Fashion Frame AI](https://fashionframe.ai/) | May 2026 – Present | Dubai, UAE |
+| 🔵 **Senior API Integration Engineer** | Shory Insurance Brokers (First.tech) | Nov 2024 – Dec 2026 | Abu Dhabi & Dubai, UAE |
 | 🟢 **QA Engineer** | Skyloov Property Portal | Jul 2023 – Oct 2024 | Dubai, UAE |
-| 🟡 **Data Quality Engineer** | Aspire IT / WeightWatchers | Jan 2023 – Feb 2024 | Amman, Jordan |
-| 🟣 **Performance Engineer** | Aspire IT Services / WeightWatchers | Oct 2022 – Jan 2023 | Amman, Jordan |
-| 🔴 **QA Engineer** | Aspire IT Services / WeightWatchers | Jul 2022 – Sep 2022 | Amman, Jordan |
+| 🟡 **Data Quality & Performance Engineer** | Aspire IT Services / WeightWatchers | Jul 2022 – Jul 2023 | Amman, Jordan |
 
 ---
 
